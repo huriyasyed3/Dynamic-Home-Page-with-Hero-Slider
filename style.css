@@ -1,0 +1,82 @@
+ /* .hero-slide {
+      transition: opacity 800ms ease-in-out;
+    }
+    .hero-slide.active {
+      opacity: 1;
+    }
+    .hero-slide.inactive {
+      opacity: 0;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+    .cta-btn {
+      transition: all 0.3s ease;
+    }
+    .cta-btn:hover {
+      transform: scale(1.08) translateY(-2px);
+      box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.3);
+    }
+    .dot {
+      transition: all 0.3s ease;
+    }
+    .dot.active {
+      background-color: #3b82f6;
+      transform: scale(1.4);
+    } */
+
+    /* ============================================= */
+/* HERO SLIDER CUSTOM STYLES                     */
+/* ============================================= */
+
+/* Transition for smooth fade effect between slides */
+.hero-slide {
+    transition: opacity 800ms ease-in-out;   /* Takes 800ms to fade in/out smoothly */
+}
+
+/* Active slide - fully visible */
+.hero-slide.active {
+    opacity: 1;     /* Current slide is completely visible */
+}
+
+/* Inactive slides - completely hidden */
+.hero-slide.inactive {
+    opacity: 0;                    /* Hide the slide using opacity */
+    position: absolute;            /* All slides stacked on top of each other */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* ============================================= */
+/* CALL TO ACTION BUTTON STYLES                  */
+/* ============================================= */
+
+/* Smooth transition for button hover effects */
+.cta-btn {
+    transition: all 0.3s ease;     /* All properties animate smoothly in 0.3 seconds */
+}
+
+/* Hover state for CTA button */
+.cta-btn:hover {
+    transform: scale(1.08) translateY(-2px);   /* Slightly enlarge and lift the button */
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.3);  /* Add subtle shadow for depth */
+}
+
+/* ============================================= */
+/* SLIDE INDICATOR DOTS STYLES                   */
+/* ============================================= */
+
+/* Smooth transition for dot hover and active states */
+.dot {
+    transition: all 0.3s ease;     /* Smooth animation when dot becomes active */
+}
+
+/* Active dot styling */
+.dot.active {
+    background-color: #3b82f6;     /* Blue color for the current active slide */
+    transform: scale(1.4);         /* Make active dot slightly bigger */
+}

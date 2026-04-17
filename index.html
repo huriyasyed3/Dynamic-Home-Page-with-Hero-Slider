@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huriya | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+ 
+</head>
+<body class="bg-zinc-950 text-white font-sans">
+
+  <!-- Hero Section -->
+  <section id="hero" class="relative h-screen overflow-hidden">
+    
+    <!-- Slides Container -->
+    <div id="slides" class="relative h-full w-full"></div>
+
+    <!-- Overlay Gradient -->
+    <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/60 to-black/80 z-10"></div>
+
+    <!-- Content (same for all slides, content changes per slide) -->
+    <div class="absolute inset-0 z-20 flex items-center justify-center px-6">
+      <div id="slide-content" class="max-w-4xl text-center space-y-6 transition-all duration-700">
+        <!-- Dynamically filled by JS -->
+      </div>
+    </div>
+
+    <!-- Navigation Arrows -->
+    <button id="prev-btn"
+            class="absolute left-6 top-1/2 -translate-y-1/2 z-30 bg-black/50 hover:bg-black/80 text-white p-4 rounded-full transition-all hover:scale-110 focus:outline-none focus:ring-4 focus:ring-blue-500"
+            aria-label="Previous slide">
+      <i class="fas fa-chevron-left text-2xl"></i>
+    </button>
+    
+    <button id="next-btn"
+            class="absolute right-6 top-1/2 -translate-y-1/2 z-30 bg-black/50 hover:bg-black/80 text-white p-4 rounded-full transition-all hover:scale-110 focus:outline-none focus:ring-4 focus:ring-blue-500"
+            aria-label="Next slide">
+      <i class="fas fa-chevron-right text-2xl"></i>
+    </button>
+
+    <!-- Slide Indicators (Dots) -->
+    <div id="dots" class="absolute bottom-10 left-1/2 -translate-x-1/2 z-30 flex gap-3"></div>
+  </section>
+   <script src="script.js"></script>
+</body>
+</html>
